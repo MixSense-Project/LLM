@@ -1,0 +1,3 @@
+[server]
+# Stop the first-run terminal email prompt.
+showEmailPrompt = false

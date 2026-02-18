@@ -1,0 +1,52 @@
+# --------------------
+# Secrets / credentials
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Python
+# --------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --------------------
+# OS / IDE
+# --------------------
+.DS_Store
+.vscode/
+.idea/
+.cursor/
+*.code-workspace
+
+# --------------------
+# Streamlit
+# --------------------
+.streamlit/secrets.toml
+
+# --------------------
+# Data (do NOT commit raw exports / personal logs)
+# --------------------
+data/
+**/StreamingHistory*.csv
+**/multiple_playlists_combined*.csv
+**/meta_data_ppc*.csv
+**/test_ind*.csv
+**/test1*.csv
+
+# Personal / derived signals (optional, regenerate locally)
+mixsense_outputs/artist_preference.csv
+mixsense_outputs/artist_match_report.json
+mixsense_outputs/data_report.json
